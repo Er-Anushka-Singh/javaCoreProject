@@ -1,0 +1,49 @@
+package DominosProject;
+
+
+public class Pizza implements Eatable {
+
+	
+	String name;
+	
+	String size;
+	String categories;
+	
+	Pizza(String name, String size, String categories){
+		this.name=name;
+		
+		this.size=size;
+		this.categories=categories;
+	}
+	
+	@Override
+	public void eat() {
+		System.out.println("Yummy ! you have choosen Great Pizza !  Enjoy it ");
+	}
+	
+	@Override
+	public void size() {
+		System.out.println("Size has been selected "+size);
+	}
+	@Override
+	public void categories() {
+	System.out.println("Categories has been selected "+categories);
+	}
+
+	@Override
+	public void price() {
+		if(size.equalsIgnoreCase("Small"))
+		System.out.println("Your price is : Rs300");
+		if(size.equalsIgnoreCase("Medium"))
+				System.out.println("Your price is : Rs600");
+		if(size.equalsIgnoreCase("Large"))
+			System.out.println("Your price is : Rs900");
+		
+	}
+
+	@Override
+	public void name() {
+		System.out.println("You have selected pizza is : "+name);
+		
+	}
+	}
